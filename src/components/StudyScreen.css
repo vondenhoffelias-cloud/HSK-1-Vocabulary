@@ -1,0 +1,117 @@
+.study-screen {
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  padding: 20px 20px 40px;
+  gap: 16px;
+  background: #faf7f2;
+}
+
+.study-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 4px;
+}
+
+.batch-label {
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #b8a898;
+  font-family: Georgia, 'Times New Roman', serif;
+}
+
+.review-badge {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #c8813a;
+  background: #fdf0e0;
+  border: 1px solid #e8cda0;
+  border-radius: 20px;
+  padding: 3px 10px;
+  font-family: Georgia, 'Times New Roman', serif;
+}
+
+.known-link {
+  font-size: 13px;
+  font-weight: 600;
+  color: #8b6f52;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-family: Georgia, 'Times New Roman', serif;
+  padding: 4px 8px;
+  border-radius: 8px;
+  transition: background 0.15s;
+}
+
+.known-link:hover {
+  background: #f0e8dc;
+}
+
+/* Progress bar */
+.progress-bar-wrap {
+  height: 5px;
+  background: #e8ddd0;
+  border-radius: 10px;
+  overflow: hidden;
+  margin: 0 4px;
+}
+
+.progress-bar-fill {
+  height: 100%;
+  background: #7a9e7e;
+  border-radius: 10px;
+  transition: width 0.4s ease;
+}
+
+/* Dot row */
+.dot-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  justify-content: center;
+  padding: 4px 0;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  transition: background 0.3s;
+}
+
+.dot-cleared {
+  background: #7a9e7e;
+}
+
+.dot-current {
+  background: #c8813a;
+  transform: scale(1.2);
+}
+
+.dot-pending {
+  background: #e0d4c4;
+}
+
+/* Card area */
+.card-area {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  padding: 8px 0;
+}
+
+.queue-count {
+  text-align: center;
+  font-size: 12px;
+  color: #c4b4a4;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-style: italic;
+}

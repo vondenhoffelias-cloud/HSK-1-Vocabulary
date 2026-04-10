@@ -1,0 +1,12 @@
+/* App-level reset — all screen-specific styles live in component CSS */
+* {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background: #faf7f2;
+}
